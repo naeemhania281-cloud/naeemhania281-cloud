@@ -1,16 +1,29 @@
-## Hi there 👋
+Hi, I'm Hania Naeem 👋
 
-<!--
-**naeemhania281-cloud/naeemhania281-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring AI Engineer | Python Learner
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently exploring the world of Artificial Intelligence and developing my programming skills through learning and practical projects.
+
+🌱 Currently Learning
+- Python Programming
+- Artificial Intelligence
+- Machine Learning Fundamentals
+
+🛠️ Tools & Technologies
+- Python
+- Google Colab
+- Jupyter Notebook
+
+🎯 My Goals
+- Strengthen my programming skills.
+- Build practical AI and Machine Learning projects.
+- Learn new technologies and improve through practice.
+
+📌 My Journey
+I'm at the beginning of my AI journey, and this GitHub profile is where I'll share my learning, experiments, and projects.
+
+### Let's Connect!
+I'm always interested in learning, exploring, and growing in technology.
+
